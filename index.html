@@ -1,0 +1,57 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="UTF-8">
+  <meta http-equiv="X-UA-Compatible" content="IE=edge">
+  <meta name="viewport" content="width=device-width, initial-scale=1.0">
+  <title>BonCredit Content Library</title>
+  <link rel="stylesheet" href="style.css">
+  <script defer src="script.js"></script>
+</head>
+<body>
+  <header>
+    <h1>BonCredit Content Library</h1>
+    <p>Your central hub for planning and tracking social content.</p>
+  </header>
+  <section class="controls">
+    <div class="control-group">
+      <label for="searchInput">Search:</label>
+      <input type="text" id="searchInput" placeholder="Search topics or scripts...">
+    </div>
+    <div class="control-group">
+      <label for="pillarFilter">Pillar:</label>
+      <select id="pillarFilter">
+        <option value="">All</option>
+        <!-- Options populated by script -->
+      </select>
+    </div>
+    <div class="control-group">
+      <label for="platformFilter">Platform:</label>
+      <select id="platformFilter">
+        <option value="">All</option>
+        <option value="TikTok">TikTok</option>
+        <option value="Reddit">Reddit</option>
+        <option value="Instagram">Instagram</option>
+        <option value="YouTube">YouTube</option>
+        <option value="Blog">Blog</option>
+      </select>
+    </div>
+    <div class="control-group">
+      <label for="statusFilter">Status:</label>
+      <select id="statusFilter">
+        <option value="">All</option>
+        <option value="Idea">Idea</option>
+        <option value="Draft">Draft</option>
+        <option value="Scheduled">Scheduled</option>
+        <option value="Live">Live</option>
+      </select>
+    </div>
+  </section>
+  <main id="contentGrid" class="content-grid">
+    <!-- Cards will be injected here -->
+  </main>
+  <footer>
+    <p>Powered by BonCredit &mdash; Visit our site <a href="https://boncredit.ai/" target="_blank" rel="noopener">boncredit.ai</a>.</p>
+  </footer>
+</body>
+</html>
